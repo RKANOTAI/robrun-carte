@@ -29,6 +29,7 @@ Carte de la ville (dossier `looty-bay/`) : les 35 lieux de Looty Bay, leurs poin
 - Onglet Objets : rareté, prix de base et prix au Fence selon la notoriété, lieux où trouver chaque objet.
 - Onglet Collections : les 34 collections de la Collection Table (Basique, Peu commune, Spéciale, Unique), la caisse obtenue et son prix chez le Smuggler, et pour chaque objet où le trouver sur la carte ou chez quel revendeur l'acheter.
 - Lien direct : `#lieu/looty-bay-bank`, `#objet/gold_bar_1`.
+- Langue : anglais par défaut, français si le navigateur est en français. Le bouton FR/EN en haut change de langue et retient le choix ; `?lang=fr` ou `?lang=en` force une langue dans un lien.
 - Onglet Cargaisons : 170 emplacements aléatoires et 8 cargaisons fixes, calques distincts, points cliquables avec altitude et décompte sur chaque fiche de lieu.
 - Plants et réactifs recherchables (`plantweed`, `bidon`, `laboratoire`) ; leur commerce d’apparition reste explicitement non déterminé.
 - Liens directs de cargaison : `#cargaisons`, `#cargaison/481`, `#objet/reagents_1`. [Sources et limites](looty-bay/CARGO-SOURCES.md), [coordonnées CSV](looty-bay/cargo-locations.csv).
