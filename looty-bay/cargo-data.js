@@ -15,56 +15,72 @@ globalThis.CARGO_DATA = {
       "name": "Buisson en croissance",
       "rarity": 2,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Growing Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "bush_growing_2",
       "name": "Buisson en croissance",
       "rarity": 4,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Growing Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "bush_growing_3",
       "name": "Buisson en croissance",
       "rarity": 5,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Growing Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "bush_mature_1",
       "name": "Buisson mature",
       "rarity": 2,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Mature Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "bush_mature_2",
       "name": "Buisson mature",
       "rarity": 4,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Mature Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "bush_mature_3",
       "name": "Buisson mature",
       "rarity": 5,
       "aliases": "plantweed plant weed plante culture",
-      "use": "À installer sur une table de culture pour produire des colis de récolte."
+      "use": "À installer sur une table de culture pour produire des colis de récolte.",
+      "name_en": "Mature Bush",
+      "use_en": "Set it on a growing table to produce harvest packages."
     },
     {
       "id": "reagents_1",
       "name": "Bidons de réactifs",
       "rarity": 2,
       "aliases": "bidon laboratoire lab chimie canister reagent",
-      "use": "Utilisés dans le réacteur chimique du laboratoire pour fabriquer des cristaux."
+      "use": "Utilisés dans le réacteur chimique du laboratoire pour fabriquer des cristaux.",
+      "name_en": "Reagent Canisters",
+      "use_en": "Used in the lab's chemical reactor to make crystals."
     },
     {
       "id": "reagents_2",
       "name": "Réactifs de qualité",
       "rarity": 4,
       "aliases": "bidon laboratoire lab chimie canister reagent",
-      "use": "Utilisés dans le réacteur chimique pour fabriquer des cristaux de meilleure qualité."
+      "use": "Utilisés dans le réacteur chimique pour fabriquer des cristaux de meilleure qualité.",
+      "name_en": "Quality Reagents",
+      "use_en": "Used in the chemical reactor to make higher-quality crystals."
     }
   ],
   "buildings": [
@@ -1346,19 +1362,23 @@ globalThis.CARGO_DATA = {
   "reportsChecked": "27/11/2026",
   "reportSources": {
     "player": {
-      "title": "Observation en jeu du contributeur (27/11/2026)"
+      "title": "Observation en jeu du contributeur (27/11/2026)",
+      "title_en": "In-game sighting by the contributor (27/11/2026)"
     },
     "showgamer": {
       "title": "ShowGamer — guide des plantes",
-      "url": "https://showgamer.com/en/guides/7553-kak-vyrashchivat-rasteniya-v-rob-run-gde-nayti-i-kak-zarabotat-dengi"
+      "url": "https://showgamer.com/en/guides/7553-kak-vyrashchivat-rasteniya-v-rob-run-gde-nayti-i-kak-zarabotat-dengi",
+      "title_en": "ShowGamer — plant guide"
     },
     "reddit": {
       "title": "Reddit — témoignage de joueur (voir sa correction)",
-      "url": "https://www.reddit.com/r/robrun/comments/1y4nnqi/comment/19t4ztbjxuctc/?force-legacy-sct=1"
+      "url": "https://www.reddit.com/r/robrun/comments/1y4nnqi/comment/19t4ztbjxuctc/?force-legacy-sct=1",
+      "title_en": "Reddit — player report (see their correction)"
     },
     "helper": {
       "title": "Rob Run Helper — itinéraire des réactifs",
-      "url": "https://robrunhelper.tips/"
+      "url": "https://robrunhelper.tips/",
+      "title_en": "Rob Run Helper — reagent route"
     }
   },
   "reports": [
@@ -1371,7 +1391,9 @@ globalThis.CARGO_DATA = {
       "sources": [
         "player",
         "showgamer"
-      ]
+      ],
+      "detail_en": "Only plants on the contributor's visits. The guide also names the gun shop in south Downtown for plants, without saying they are the only cargo there.",
+      "confidence_en": "In-game sighting; presence backed by a guide"
     },
     {
       "slug": "equipment-store-east",
@@ -1380,7 +1402,9 @@ globalThis.CARGO_DATA = {
       "confidence": "Témoignage de joueur",
       "sources": [
         "reddit"
-      ]
+      ],
+      "detail_en": "A player reports a green plant on the floor near the till of the tactical gear store in south Downtown. They corrected their first message, which named the gun shop.",
+      "confidence_en": "Player report"
     },
     {
       "slug": "rusty-burgers-cafe",
@@ -1389,7 +1413,9 @@ globalThis.CARGO_DATA = {
       "confidence": "Signalement dans un guide",
       "sources": [
         "showgamer"
-      ]
+      ],
+      "detail_en": "The guide names the area around Rusty's Burgers as a place to look for plants. The exact spot and whether it is inside are not established.",
+      "confidence_en": "Mentioned in a guide"
     },
     {
       "slug": "gas-station",
@@ -1398,7 +1424,9 @@ globalThis.CARGO_DATA = {
       "confidence": "Itinéraire communautaire à confirmer",
       "sources": [
         "helper"
-      ]
+      ],
+      "detail_en": "Canisters reported in the garage and the back room. The guide says its positions and odds are not yet checked in game.",
+      "confidence_en": "Community route, to be confirmed"
     },
     {
       "slug": "electronics-store-east",
@@ -1407,7 +1435,9 @@ globalThis.CARGO_DATA = {
       "confidence": "Itinéraire communautaire à confirmer",
       "sources": [
         "helper"
-      ]
+      ],
+      "detail_en": "Canisters reported in the back room of the Downtown store, north of the gas station. The guide says its positions and odds are not yet checked in game.",
+      "confidence_en": "Community route, to be confirmed"
     }
   ]
 };
